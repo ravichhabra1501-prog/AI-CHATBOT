@@ -60,6 +60,7 @@ This project is built with .
 ## How can I deploy this project?
 
 You can deploy this project to various platforms:
+
 - **Netlify**: Connect your GitHub repo for automatic deployments
 - **Vercel**: Similar to Netlify, supports serverless functions
 - **Heroku**: Deploy with Procfile configuration
@@ -68,7 +69,8 @@ You can deploy this project to various platforms:
 ## Environment Variables
 
 Make sure to set the following environment variables:
+
 - `VITE_SUPABASE_URL`: Your Supabase project URL
 - `VITE_SUPABASE_PUBLISHABLE_KEY`: Your Supabase public API key
 - `OPENAI_API_KEY`: Your OpenAI API key (for Supabase Edge Functions)
-"# AI-CHATBOT"  
+  "# AI-CHATBOT"
